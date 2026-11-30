@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin-server/
+
+Sitemap: https://ourperfectprintingsolution.com.np/sitemap.xml

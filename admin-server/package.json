@@ -1,0 +1,16 @@
+{
+  "name": "perfect-printers-admin-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Local, dependency-free admin panel for editing the Perfect Printers website (ourperfectprintingsolution.com.np) — edits js/data.js and the page HTML files directly, no database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Anil Shrestha (https://anilshrestha11.com.np)",
+  "license": "UNLICENSED",
+  "dependencies": {}
+}
